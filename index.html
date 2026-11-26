@@ -223,5 +223,34 @@
         © 2026 Eduardo Soares · <a href="https://eduardo938soares-dot.github.io/eduardo938soares-dot/" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </footer>
+    <!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { margin:0; height:100vh; display:grid; place-items:center; background:#05080a; }
+  .anel {
+    width:220px; height:220px; border-radius:50%;
+    border:22px solid #22ff6a;
+    box-shadow: 0 0 25px #22ff6a, 0 0 60px #0fbf4a,
+                inset 0 0 25px #0fbf4a;
+    display:grid; place-items:center;
+    animation: pulsar 2.5s ease-in-out infinite;
+  }
+  .simbolo {
+    width:70px; height:70px; background:#22ff6a;
+    clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+    filter: drop-shadow(0 0 12px #22ff6a);
+  }
+  @keyframes pulsar {
+    50% { box-shadow: 0 0 45px #22ff6a, 0 0 110px #0fbf4a,
+                      inset 0 0 40px #0fbf4a; }
+  }
+</style>
+</head>
+<body>
+  <div class="anel"><div class="simbolo"></div></div>
+</body>
+</html>
   </body>
             </html>
